@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Testing and cache
+.pytest_cache/
+.coverage
+
+# Logs and uploaded documents
+*.log
+uploads/
