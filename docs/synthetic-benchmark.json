@@ -1,0 +1,20 @@
+{
+  "scope": "10 hand-authored synthetic cases; repeated 100 times for timing; not an ML or gateway benchmark",
+  "n_labeled": 10,
+  "timing_samples": 1000,
+  "accuracy": 0.9,
+  "precision": 0.8,
+  "recall": 1.0,
+  "f1": 0.888888888888889,
+  "confusion": {
+    "tp": 4,
+    "tn": 5,
+    "fp": 1,
+    "fn": 0
+  },
+  "inspection_ms": {
+    "p50": 0.011336999989453034,
+    "p95": 0.013750999983130896,
+    "p99": 0.02410700000154975
+  }
+}

@@ -1,0 +1,2 @@
+# Deployment
+Follow README quick start. Docker Compose configuration exposes only loopback port 8000 and persists SQLite in a volume. Demo login is off by default. For a non-demo local account use strong administrator bootstrap credentials. The configuration has not been Docker-tested. Public deployment is outside the verified scope. Before considering hosting, implement stronger security controls from SECURITY.md, HTTPS, hardened secret management, and PostgreSQL/RLS/OPA with independently tested tenant isolation.

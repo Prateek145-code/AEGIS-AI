@@ -1,0 +1,5 @@
+fastapi==0.128.2
+uvicorn==0.48.0
+argon2-cffi==25.1.0
+pypdf==5.9.0
+python-multipart==0.0.29

@@ -1,0 +1,2 @@
+# Benchmarks
+Run `python scripts/benchmark.py`. It measures local deterministic inspection against ten hand-authored labels, repeated for timing. Results are machine-specific, not a model evaluation or end-to-end gateway latency. A benign security discussion containing a keyword deliberately illustrates a false positive. No performance or accuracy claim for a trained model is made. See synthetic-benchmark.json for the measured results.

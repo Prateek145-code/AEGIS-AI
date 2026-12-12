@@ -1,0 +1,14 @@
+services:
+  gateway:
+    build: .
+    ports:
+      - '127.0.0.1:8000:8000'
+    environment:
+      AEGIS_DEMO: ${AEGIS_DEMO:-0}
+      AEGIS_ADMIN_EMAIL: ${AEGIS_ADMIN_EMAIL:-}
+      AEGIS_ADMIN_PASSWORD: ${AEGIS_ADMIN_PASSWORD:-}
+      AEGIS_SECURE_COOKIE: ${AEGIS_SECURE_COOKIE:-0}
+    volumes:
+      - aegis-data:/data
+volumes:
+  aegis-data:
